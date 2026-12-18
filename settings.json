@@ -1,0 +1,6 @@
+{
+  "canvas": { "width": 1920, "height": 1080 },
+  "image": { "maxWidth": 1400, "maxHeight": 800, "smoothingQuality": "high" },
+  "placement": { "centerX": 0.5, "centerY": 0.5 },
+  "frame": { "thicknessPerColor": 14, "padding": 0, "roundedCorners": false, "cornerRadius": 80, "sampleCount": 72 }
+}

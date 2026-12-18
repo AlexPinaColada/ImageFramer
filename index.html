@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ImageFramer • Piña Colada Resort</title><link rel="stylesheet" href="styles.css">
+<script defer src="code.js"></script>
+<header><b><i>◈</i> ImageFramer</b><small>from: THE PIÑA COLADA RESORT &nbsp; / &nbsp; 02</small></header>
+<main>
+<section><h1>Batch framing</h1>
+<fieldset disabled>
+<label>01 &nbsp; Source images</label>
+<input hidden id="folder" type="file" webkitdirectory multiple>
+<input hidden id="files" type="file" accept=".png,.jpg,.jpeg" multiple>
+<button id="pick">Select folder</button><button id="browse">Select files</button>
+<p id="count">JPG and PNG · Includes subfolders</p>
+<label for="preset">02 &nbsp; Select frame</label>
+<select id="preset"></select><div id="palette"></div>
+<label for="corners">03 &nbsp; Frame corners</label>
+<select id="corners"><option value="square">Square</option><option value="rounded">Rounded</option></select>
+<div id="roundness" hidden><label for="cornerRadius">Corner radius <output id="cornerValue" for="cornerRadius"></output></label>
+<input id="cornerRadius" type="range" min="1" step="1"></div>
+<button id="create" disabled>Create photo frames ↓</button>
+</fieldset>
+<p>Allow multiple downloads when prompted. Your images stay on this device.</p>
+</section>
+<section><div class="bar"><strong>Preview</strong><small id="size"></small></div>
+<canvas></canvas>
+<select aria-label="Preview image" id="preview" hidden></select>
+<p id="info">Select images to preview the frame.</p>
+</section></main>
+<footer><strong role="status" id="status">Loading settings…</strong><div id="results"></div></footer>
+</html>
